@@ -1,1 +1,1 @@
-Welcome to the Gn-teq wiki!
+page number 1
