@@ -1,6 +1,4 @@
-# Table of content
- 
-1. [CRM](#C-R-M)
+
 ## Heading 2
 | Col 1 | Description |
 | ------------- | ------------- |
