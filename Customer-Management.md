@@ -1,7 +1,6 @@
 #### 1. View Customers
 
-<span style="color: #f2cf4a; font-family: Babas; font-size: 5em;">The user can view the defined customers in the GNTEQ portal by navigating to the ‘Customer’ screen by choosing the CRM module from the left navigation panel as follows:</span>
-
+The user can view the defined customers in the GNTEQ portal by navigating to ‘Customer’ screen by choosing the CRM module from the left navigation panel as follows:
 
 
 ![image](https://github.com/Deema05-93/Gn-teq/assets/143944308/b4df64fb-4457-4112-a449-ca67978b0411)<img src="/img/contact.png" alt="image" width="300" height="auto">
