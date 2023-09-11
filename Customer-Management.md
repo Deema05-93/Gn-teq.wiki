@@ -1,4 +1,4 @@
-### 1. View Customers
+#### 1. View Customers
 
 The user can view the defined customers in the GNTEQ portal by navigating to the ‘Customer’ screen by choosing the CRM module from the left navigation panel as follows:
 
