@@ -15,7 +15,16 @@ Customer’ section.
 
 #### 1.1 View Customer Details
 The user can view details of an existing customer and the main branch by navigating to ‘Customer’
-                                 Screen via CRM module and clicking on Actions-Details as follows:
+                          Screen via CRM module and clicking on Actions-Details as follows:
+
+![image](https://github.com/Deema05-93/Gn-teq/assets/143944308/cc5017c9-1f1f-43fa-b993-f61dd3194dc0)
+
+*  **Edit**: the user can edit the customer profile by clicking on Edit, by referring to [‘Edit Customer’](https://github.com/Deema05-93/Gn-teq/wiki/Customer-Management/_edit#_Edit_Customer) section.
+
+*  **Delete**: the user can delete the customer profile by clicking on Delete.
+
+*  **Manage Branches**: the user can manage the customer-related branches, by referring to [‘Branches Management’](https://github.com/Deema05-93/Gn-teq/wiki/Customer-Management/_edit#_Branches_Management) section.
+
 
 
 
