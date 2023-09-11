@@ -1,4 +1,3 @@
-page number 1
 
 # Table of content
  
