@@ -28,6 +28,8 @@ The user can view details of an existing customer and the main branch by navigat
 
 The user can add a new customer by navigating to the ‘Customer’ screen via **CRM Module** and clicking on **Add New Customer** to fill in the following sections: General Info, Location, Contact Info, and Info as follows:
 
+   *  **General Info Section**
+
 
 
 
