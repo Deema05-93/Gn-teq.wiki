@@ -4,7 +4,7 @@ The user can view the defined customers in the GNTEQ portal by navigating to the
 
 ![image](https://github.com/Deema05-93/Gn-teq/assets/143944308/b4df64fb-4457-4112-a449-ca67978b0411)
 
-* **Add New Customer:** The user can add customers by clicking on Add New Customer, referring to (https://github.com/Deema05-93/Gn-teq/wiki/Customer-Management#2-add-new-customer) section.
+* **Add New Customer:** The user can add customers by clicking on Add New Customer, referring to [Add New Customer] (https://github.com/Deema05-93/Gn-teq/wiki/Customer-Management#2-add-new-customer) section.
 
 * **Search:** The user can search for the customers by Customer Name, Customer Code, and Customer Branch Code, by using the search field.
 
