@@ -2,7 +2,8 @@
 
 The user can view the defined customers in the GNTEQ portal by navigating to the ‘Customer’ screen by choosing the CRM module from the left navigation panel as follows:
 
-![image](https://github.com/Deema05-93/Gn-teq/assets/143944308/b4df64fb-4457-4112-a449-ca67978b0411)
+
+![image](https://github.com/Deema05-93/Gn-teq/assets/143944308/b4df64fb-4457-4112-a449-ca67978b0411)<img src="/img/contact.png" alt="image" width="300" height="auto">
 
 * **Add New Customer:** The user can add customers by clicking on **Add New Customer**, referring to [Add New Customer](https://github.com/Deema05-93/Gn-teq/wiki/Customer-Management#2-add-new-customer) section.
 
@@ -28,7 +29,12 @@ The user can view details of an existing customer and the main branch by navigat
 
 The user can add a new customer by navigating to the ‘Customer’ screen via **CRM Module** and clicking on **Add New Customer** to fill in the following sections: General Info, Location, Contact Info, and Info as follows:
 
-   *  **General Info Section**
+   **General Info Section**
+
+
+![image](https://github.com/Deema05-93/Gn-teq/assets/143944308/08586165-1486-4308-8e1a-b1a51bd3fdca)
+
+
 
 
 
