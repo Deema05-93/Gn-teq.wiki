@@ -3,7 +3,7 @@
  
 1. [Customer Management](#Customer-Management)
    * [View Customer](https://github.com/Deema05-93/Gn-teq/wiki/Customer-Management)
-   * [View Customer Details](#View-Customer-Details)
+   * [View Customer Details](https://github.com/Deema05-93/Gn-teq/wiki/Customer-Management)
    * [Add New Customer](#Add-New-Customer)
    * [Edit Customer](#Edit-Customer)
 2. [Branch Management](#Branch-Management)
