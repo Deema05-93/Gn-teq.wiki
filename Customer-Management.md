@@ -25,6 +25,7 @@ The user can view details of an existing customer and the main branch by navigat
 
 *  **Manage Branches**: the user can manage the customer-related branches, by referring to [‘Branches Management’](https://github.com/Deema05-93/Gn-teq/wiki/Customer-Management/_edit#_Branches_Management) section.
 
+#### 2. Add New Customer
 
 
 
