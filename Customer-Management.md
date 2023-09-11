@@ -9,7 +9,7 @@ Customer’ section.
 
 * **Search:** The user can search for the customers by Customer Name, Customer Code, and Customer Branch Code, by using the search field.
 
-* **Actions**: by clicking on this button the user can view specific customer details through the  [View Customer Details](https://github.com/Deema05-93/Gn-teq/wiki/View-Customers/_edit#_View_Customer_Details) section, edit the customer by referring to [Edit Customer](https://github.com/Deema05-93/Gn-teq/wiki/View-Customers/_edit#_Edit_Customer) section, or delete the customer as shown below:
+* **Actions**: by clicking on this button the user can view specific customer details through the  [View Customer Details](https://github.com/Deema05-93/Gn-teq/wiki/Customer-Management#11-view-customer-details) section, edit the customer by referring to [Edit Customer](https://github.com/Deema05-93/Gn-teq/wiki/View-Customers/_edit#_Edit_Customer) section, or delete the customer as shown below:
 
 ![image](https://github.com/Deema05-93/Gn-teq/assets/143944308/6702b88f-57a8-4c5a-a987-20473568ef24)
 
