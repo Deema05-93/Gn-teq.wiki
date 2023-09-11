@@ -8,4 +8,8 @@ page number 1
    * [Add New Customer](#Add-New-Customer)
    * [Edit Customer](#Edit-Customer)
 2. [Branch Management](#Branch-Management)
+   * [View Branch](#View-Branch)
+   * [View Branch Details](#View-Branch-Details)
+   * [Add New Branch](#Add-New-Branch)
+   * [Edit Branch](#Edit-Branch)
 
