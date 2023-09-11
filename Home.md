@@ -2,7 +2,7 @@
 # Table of content
  
 1. [Customer Management](#Customer-Management)
-   * [View Customer](https://github.com/Deema05-93/Gn-teq/wiki/Customer-Management)
+   * [View Customer](https://github.com/Deema05-93/Gn-teq/wiki/Customer-Management#1-view-customers)
    * [View Customer Details](https://github.com/Deema05-93/Gn-teq/wiki/Customer-Management#11-view-customer-details)
    * [Add New Customer](https://github.com/Deema05-93/Gn-teq/wiki/Customer-Management#2-add-new-customer)
    * [Edit Customer](#Edit-Customer)
