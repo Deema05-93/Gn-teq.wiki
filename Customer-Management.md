@@ -13,5 +13,7 @@ Customer’ section.
 
 ![image](https://github.com/Deema05-93/Gn-teq/assets/143944308/6702b88f-57a8-4c5a-a987-20473568ef24)
 
+#### 1.1 View Customer Details
+
 
 
