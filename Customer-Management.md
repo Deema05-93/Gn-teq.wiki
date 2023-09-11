@@ -4,7 +4,7 @@ The user can view the defined customers in the GNTEQ portal by navigating to the
 
 ![image](https://github.com/Deema05-93/Gn-teq/assets/143944308/b4df64fb-4457-4112-a449-ca67978b0411)
 
-* **Add New Customer:** The user can add customers by clicking on Add New Customer, referring to [Add New Customer](https://github.com/Deema05-93/Gn-teq/wiki/Customer-Management#2-add-new-customer) section.
+* **Add New Customer:** The user can add customers by clicking on **Add New Customer**, referring to [Add New Customer](https://github.com/Deema05-93/Gn-teq/wiki/Customer-Management#2-add-new-customer) section.
 
 * **Search:** The user can search for the customers by Customer Name, Customer Code, and Customer Branch Code, by using the search field.
 
@@ -14,17 +14,22 @@ The user can view the defined customers in the GNTEQ portal by navigating to the
 
 #### 1.1 View Customer Details
 The user can view details of an existing customer and the main branch by navigating to ‘Customer’
-                          Screen via CRM module and clicking on Actions-Details as follows:
+                          Screen via the **CRM module** and clicking on **Actions-Details** as follows:
 
 ![image](https://github.com/Deema05-93/Gn-teq/assets/143944308/cc5017c9-1f1f-43fa-b993-f61dd3194dc0)
 
-*  **Edit**: the user can edit the customer profile by clicking on Edit, by referring to [‘Edit Customer’](https://github.com/Deema05-93/Gn-teq/wiki/Customer-Management/_edit#_Edit_Customer) section.
+*  **Edit**: the user can edit the customer profile by clicking on **Edit**, by referring to [‘Edit Customer’](https://github.com/Deema05-93/Gn-teq/wiki/Customer-Management/_edit#_Edit_Customer) section.
 
-*  **Delete**: the user can delete the customer profile by clicking on Delete.
+*  **Delete**: the user can delete the customer profile by clicking on **Delete**.
 
 *  **Manage Branches**: the user can manage the customer-related branches, by referring to [‘Branches Management’](https://github.com/Deema05-93/Gn-teq/wiki/Customer-Management/_edit#_Branches_Management) section.
 
 #### 2. Add New Customer
+
+The user can add a new customer by navigating to the ‘Customer’ screen via **CRM Module** and clicking on **Add New Customer** to fill in the following sections: General Info, Location, Contact Info, and Info as follows:
+
+
+
 
 
 
