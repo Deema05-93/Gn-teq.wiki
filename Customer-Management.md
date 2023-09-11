@@ -14,6 +14,9 @@ Customer’ section.
 ![image](https://github.com/Deema05-93/Gn-teq/assets/143944308/6702b88f-57a8-4c5a-a987-20473568ef24)
 
 #### 1.1 View Customer Details
+The user can view details of an existing customer and the main branch by navigating to ‘Customer’
+                                 Screen via CRM module and clicking on Actions-Details as follows:
+
 
 
 
