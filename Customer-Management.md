@@ -40,5 +40,3 @@ The user can add a new customer by navigating to the ‘Customer’ screen via *
 
 
 
-
-
