@@ -96,3 +96,37 @@ o	Property Name: this represents the field name.
 
 o	Property Value: this represents the field value. 
 
+**Location Section**
+
+![image](https://github.com/Deema05-93/Gn-teq/assets/143944308/1eff383d-e85b-4698-bebc-17a383c213cb)
+
+                          Figure 6- Add New Customer - Location    
+
+* **Country**: this field represents the country of the company’s main branch. 
+* **City**: this field represents the city of the company’s main branch.
+* **Address Line1**: this field represents the company’s primary contact address.
+* **Address Line2**: this field represents the company’s secondary contact address.
+* **ZIP Code**: this field represents the company’s Zip Code.
+* **Location Code 1**: this field represents the company’s location address using any of the following options, e.g.: W3words, google maps short address, etc.
+* **Location Code 2**: this field represents the company’s location address using any of the following options, e.g.: W3words, google maps short address, etc.
+* **Location Code 3**: this field represents the company’s location address using any of the following options, e.g.: W3words, google maps short address, etc.
+* **Fax Number**: this field represents the company’s fax number.
+* **Contact Name**: this field represents the person who is responsible for communicating on behalf of the company.
+* **Email**: this field represents the contact person’s email address.
+* **Phone**: this field represents the contact person’s mobile number.
+* **Branch Address Status**: this field represents the status for the customer’s main branch address where active means that the branch address is currently in use and inactive means that the address is no longer used, ‘active’ is selected by default upon account creation.
+* **Same As Billing checkbox**: if this option is checked, then the system replicates the information added in contact info to reflect as the billing address as well. If this is not checked, the user can then add the preferred billing address.
+* **Note**: the system creates two addresses: Branch Address and Contact Address based on the entered information, where the billing address is created if ‘Same As Billing’ is checked
+
+
+Upon filling in the required information mentioned above, the user can create the customer by clicking on the **'Save'** button, where the account will successfully be saved, and the following page will be displayed:
+
+![image](https://github.com/Deema05-93/Gn-teq/assets/143944308/da9d7981-d2a0-43f8-84a0-a6a2ca6f6dfa)
+
+                                         Figure 7 - Add New Customer - Customer Profile
+
+
+* **Note**: the user can save the profile as a draft by selecting the 'Save as draft' option. This action will result in the account being created in a 'Draft' status, allowing users to revisit and complete the customer profile later.
+
+
+
