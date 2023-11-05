@@ -6,21 +6,26 @@ The user can view their defined customers in the System by navigating to ‘Cust
 
 ![image](https://github.com/Deema05-93/Gn-teq/assets/143944308/d50ac76a-7d1f-4eec-b87f-92b9bc84178d)
 
-                                   Figure 1- View Customers
+                                         Figure 1- View Customers
 
-* **Add New Customer:** The user can add customers by clicking on **Add New Customer**, referring to [Add New Customer](https://github.com/Deema05-93/Gn-teq/wiki/Customer-Management#2-add-new-customer) section.
+* **Add New Customer**: the user can add customers by clicking on ‘Add New Customer’, referring to ‘*Add New 
+Customer*’ section.
+* **Search**: the user can search for the customers by Customer Name or Customer Code by using the search field.
+* **Actions**: by clicking on Actions showing when hovering  over a customer, the user can view specific customer details through the [View Customer Details](https://github.com/Deema05-93/Gn-teq/wiki/Customer-Relationship-Management-%28CRM%29-Module/_edit#_View_Customer_Details) section,
+edit the customer by referring to [Edit Customer](https://github.com/Deema05-93/Gn-teq/wiki/Customer-Relationship-Management-%28CRM%29-Module/_edit#_View_Customer_Details_1) section,
+ or [Delete a customer](https://github.com/Deema05-93/Gn-teq/wiki/Customer-Relationship-Management-%28CRM%29-Module/_edit#_Delete_Customer_2) as shown below:
 
-* **Search:** The user can search for the customers by Customer Name, Customer Code, and Customer Branch Code, by using the search field.
+![image](https://github.com/Deema05-93/Gn-teq/assets/143944308/4d5a253e-8627-4765-84cf-5073163faf8e)
 
-* **Actions**: by clicking on this button the user can view specific customer details through the  [View Customer Details](https://github.com/Deema05-93/Gn-teq/wiki/Customer-Management#11-view-customer-details) section, edit the customer by referring to [Edit Customer](https://github.com/Deema05-93/Gn-teq/wiki/View-Customers/_edit#_Edit_Customer) section, or delete the customer as shown below:
-
-![image](https://github.com/Deema05-93/Gn-teq/assets/143944308/6702b88f-57a8-4c5a-a987-20473568ef24)
-
+                                       Figure 2 - Customers Related Actions  
 #### 1.1 View Customer Details
 The user can view details of an existing customer and the main branch by navigating to ‘Customer’
-                          Screen via the **CRM module** and clicking on **Actions-Details** as follows:
+                                 Screen via CRM Module and clicking on Details from Actions as follows:
 
-![image](https://github.com/Deema05-93/Gn-teq/assets/143944308/cc5017c9-1f1f-43fa-b993-f61dd3194dc0)
+
+![image](https://github.com/Deema05-93/Gn-teq/assets/143944308/c3a3f504-c979-45cf-9361-fe5898c6d3fb)
+
+                                       Figure 3- View Customer Details
 
 *  **Edit**: the user can edit the customer profile by clicking on **Edit**, by referring to [‘Edit Customer’](https://github.com/Deema05-93/Gn-teq/wiki/Customer-Management/_edit#_Edit_Customer) section.
 
@@ -30,12 +35,14 @@ The user can view details of an existing customer and the main branch by navigat
 
 #### 2. Add New Customer
 
-The user can add a new customer by navigating to the ‘Customer’ screen via **CRM Module** and clicking on **Add New Customer** to fill in the following sections: General Info, Location, Contact Info, and Info as follows:
+The user can add a new customer by navigating to the ‘Customer’ screen via CRM Module and clicking on Add New Customer then filling in the information in the below outlined sections: 
 
    **General Info Section**
 
 
-![image](https://github.com/Deema05-93/Gn-teq/assets/143944308/08586165-1486-4308-8e1a-b1a51bd3fdca)
+![image](https://github.com/Deema05-93/Gn-teq/assets/143944308/9632f7a6-bf75-449f-8104-ff86bf2b401f)
+
+                                  Figure 4 - Add New Customer - General Information - Logo
 
 
 
