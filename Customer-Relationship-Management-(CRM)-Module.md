@@ -1,9 +1,12 @@
+# Customer Management
 #### 1. View Customers
 
-The user can view the defined customers in the GNTEQ portal by navigating to ‘Customer’ screen by choosing the CRM module from the left navigation panel as follows:
+The user can view their defined customers in the System by navigating to ‘Customer’ screen in the CRM Module from the left navigation panel as follows:
 
 
-![image](https://github.com/Deema05-93/Gn-teq/assets/143944308/b4df64fb-4457-4112-a449-ca67978b0411)
+![image](https://github.com/Deema05-93/Gn-teq/assets/143944308/d50ac76a-7d1f-4eec-b87f-92b9bc84178d)
+
+                                   Figure 1- View Customers
 
 * **Add New Customer:** The user can add customers by clicking on **Add New Customer**, referring to [Add New Customer](https://github.com/Deema05-93/Gn-teq/wiki/Customer-Management#2-add-new-customer) section.
 
