@@ -37,7 +37,8 @@ The user can view details of an existing customer and the main branch by navigat
 
 The user can add a new customer by navigating to the ‘Customer’ screen via CRM Module and clicking on Add New Customer then filling in the information in the below outlined sections: 
 
-   **General Info Section**
+
+ **General Info Section**
 
 
 ![image](https://github.com/Deema05-93/Gn-teq/assets/143944308/9632f7a6-bf75-449f-8104-ff86bf2b401f)
@@ -45,9 +46,19 @@ The user can add a new customer by navigating to the ‘Customer’ screen via C
                                   Figure 4 - Add New Customer - General Information - Logo
 
 
-* **Edit**:  the user can edit the customer profile by clicking on the Edit         that appears when hovering over the customer details. by referring to [‘Edit Customer’](https://github.com/Deema05-93/Gn-teq/wiki/Customer-Relationship-Management-%28CRM%29-Module/_edit#_View_Customer_Details_1) section.
-* **Manage Branches**: the user can manage the customer-related branches, by referring to the [‘Branches Management’](https://github.com/Deema05-93/Gn-teq/wiki/Customer-Relationship-Management-%28CRM%29-Module/_edit#_Delete_Customer_1) section.
+* **Company Commercial Name**: this field represents the company’s trading name.
+* **Company Legal Name**: this field represents the name that appears on all official documents or legal papers.
+* **Business Type**: this field represents the company’s business industry, e.g.: Retail, Banking, e-commerce, etc.
+* **Customer Status**: this field represents the status where **active** means that the customer (main branch) is currently functioning with GN TEQ and **inactive** means that the customer is not currently using GN TEQ system, 'Active' is selected by default upon customer creation.  
+* **External Code**: this field represents the customer’s account number used for integration purposes.
+* **Logo**: the user can use the **‘Browse’** button to attach a picture of the company’s official logo. 
 
 
+
+ **Branch Section**
+
+![image](https://github.com/Deema05-93/Gn-teq/assets/143944308/a960b1ab-1943-4ea4-b0b2-0bcb6e1dd59e)
+
+                                  Figure 5- Add New Customer - Branch
 
 
