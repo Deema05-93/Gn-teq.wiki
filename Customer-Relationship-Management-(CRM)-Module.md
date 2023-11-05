@@ -1,5 +1,5 @@
-# Customer Management
-#### 1. View Customers
+# 1. Customer Management
+#### 1.1 View Customers
 
 The user can view their defined customers in the System by navigating to ‘Customer’ screen in the CRM Module from the left navigation panel as follows:
 
@@ -18,7 +18,7 @@ edit the customer by referring to [Edit Customer](https://github.com/Deema05-93/
 ![image](https://github.com/Deema05-93/Gn-teq/assets/143944308/4d5a253e-8627-4765-84cf-5073163faf8e)
 
                                        Figure 2 - Customers Related Actions  
-#### 1.1 View Customer Details
+#### 1.2 View Customer Details
 The user can view details of an existing customer and the main branch by navigating to ‘Customer’
                                  Screen via CRM Module and clicking on Details from Actions as follows:
 
@@ -33,7 +33,7 @@ The user can view details of an existing customer and the main branch by navigat
 
 *  **Manage Branches**: the user can manage the customer-related branches, by referring to [‘Branches Management’](https://github.com/Deema05-93/Gn-teq/wiki/Customer-Management/_edit#_Branches_Management) section.
 
-#### 1.2 Add New Customer
+#### 1.3 Add New Customer
 
 The user can add a new customer by navigating to the ‘Customer’ screen via CRM Module and clicking on Add New Customer then filling in the information in the below outlined sections: 
 
@@ -128,7 +128,7 @@ Upon filling in the required information mentioned above, the user can create th
 
 * **Note**: the user can save the profile as a draft by selecting the 'Save as draft' option. This action will result in the account being created in a 'Draft' status, allowing users to revisit and complete the customer profile later.
 
-#### 1.3 Edit Customer
+#### 1.4 Edit Customer
 
 The user can edit the details of an existing customer by navigating to the ‘Customer’ screen via clicking on Edit from Actions :
 
@@ -138,7 +138,7 @@ The user can edit the details of an existing customer by navigating to the ‘Cu
 
 By clicking on **‘Save changes’**, the system updates the customer’s information successfully.
          
-#### 1.4 Delete Customer 
+#### 1.5 Delete Customer 
 
 The user can delete an existing customer by navigating to the ‘Customer’ screen via **CRM Module** and clicking on Actions when hovering over the customer then clicking on ‘Delete’.
 
