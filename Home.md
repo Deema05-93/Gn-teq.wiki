@@ -11,7 +11,10 @@
    * [Add New Branch](#Add-New-Branch)
    * [Edit Branch](#Edit-Branch)
    * [Delete Branch](#Delete-Branch)
-   *[Manage Address](#Manage-Address)
-   
+   * [Manage Address](#Manage-Address)
+     * [Add Address](#Add-Address)
+     * [Edit Address](#Edit-Address)
+     * [Delete Address](#Delete-Address)
+   * [Manage Attachment](#Manage-Address)
    
 
