@@ -45,7 +45,8 @@ The user can add a new customer by navigating to the ‘Customer’ screen via C
                                   Figure 4 - Add New Customer - General Information - Logo
 
 
-
+* **Edit**:  the user can edit the customer profile by clicking on the Edit         that appears when hovering over the customer details. by referring to [‘Edit Customer’](https://github.com/Deema05-93/Gn-teq/wiki/Customer-Relationship-Management-%28CRM%29-Module/_edit#_View_Customer_Details_1) section.
+* **Manage Branches**: the user can manage the customer-related branches, by referring to the [‘Branches Management’](https://github.com/Deema05-93/Gn-teq/wiki/Customer-Relationship-Management-%28CRM%29-Module/_edit#_Delete_Customer_1) section.
 
 
 
