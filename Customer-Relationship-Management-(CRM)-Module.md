@@ -33,7 +33,7 @@ The user can view details of an existing customer and the main branch by navigat
 
 *  **Manage Branches**: the user can manage the customer-related branches, by referring to [‘Branches Management’](https://github.com/Deema05-93/Gn-teq/wiki/Customer-Management/_edit#_Branches_Management) section.
 
-#### 2. Add New Customer
+#### 1.2 Add New Customer
 
 The user can add a new customer by navigating to the ‘Customer’ screen via CRM Module and clicking on Add New Customer then filling in the information in the below outlined sections: 
 
@@ -128,5 +128,19 @@ Upon filling in the required information mentioned above, the user can create th
 
 * **Note**: the user can save the profile as a draft by selecting the 'Save as draft' option. This action will result in the account being created in a 'Draft' status, allowing users to revisit and complete the customer profile later.
 
-#### 1.2 Edit Customer
+#### 1.3 Edit Customer
+
+The user can edit the details of an existing customer by navigating to the ‘Customer’ screen via clicking on Edit from Actions :
+
+![image](https://github.com/Deema05-93/Gn-teq/assets/143944308/9c170b10-b7b0-4d2b-ae84-7c9601f73054)
+
+                                            Figure 8 - Edit Customer
+
+By clicking on **‘Save changes’**, the system updates the customer’s information successfully.
+         
+#### 1.4 Delete Customer 
+
+The user can delete an existing customer by navigating to the ‘Customer’ screen via **CRM Module** and clicking on Actions when hovering over the customer then clicking on ‘Delete’.
+
+Note: A user is unable to remove a customer who has associated branches. In order to delete a customer, all branches linked to that customer must first be deleted in addition to the main branch.
 
