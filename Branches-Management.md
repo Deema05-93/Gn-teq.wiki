@@ -92,3 +92,68 @@ The user can delete any of the existing addresses by clicking on Delete as shown
                                         Figure 16 - Delete Address
 
 
+#### 2.6 Manage Attachment 
+
+The user can click on **Add Attachment** to attach any document related to the branch:
+
+![image](https://github.com/Deema05-93/Gn-teq/assets/143944308/daab36ff-7569-4ed5-ab46-0df6dc59eba0)
+
+
+                                         Figure 17- Manage Attachments
+
+By clicking on **Save**, the system adds attachments to the branch successfully.
+
+The user can then **Edit**, **Delete** and **Download attachments** using the action buttons shown below:
+
+![image](https://github.com/Deema05-93/Gn-teq/assets/143944308/6f54d443-89cf-47b7-a9c7-a54094d3493e)
+
+                                         Figure 18 - Manage Attachments Related Actions
+
+#### 2.7 SLA Management 
+
+The user can manage and **Add**, **View**, or **Edit** Service Level Agreement (SLA) between the branch and supplier, by navigating to the Branch screen via **CRM Module** as follows:
+
+![image](https://github.com/Deema05-93/Gn-teq/assets/143944308/a8e01944-92e5-491c-a501-4b5345e26e7d)
+
+                                        Figure 19- Add SLA Contract button
+
+In order to Add SLA Contract, the user should then enter the below information: 
+
+![image](https://github.com/Deema05-93/Gn-teq/assets/143944308/4fc6f9ae-1adf-4866-b6b4-7a7e9c321613)
+
+* **Product Service**: this field represents the services e.g., Return, International, Domestic etc.… 
+* **Product Type**: this field represents the delivery service type e.g., Home Delivery, Office Delivery, Drop Off, etc.…
+* **Communication SLA Type**: this field represents the preferred communication channel with the consignee when delivering the shipment.
+* **Preferred Contact Language**: this field represents the preferred communication language for all communication done on behalf of the company.
+* **Max Delivery Attempts**: this field represents the branch’s maximum delivery attempts per shipment.
+* **Shipment Services**: this field represents the services that can be added to the shipment.
+* **Returned Shipments SLAs Warehouse Holding Duration**: this field represents the allowed period for keeping the return shipments in the warehouse.
+* **Customs Declared Value**: this field represents the shipment value to be declared to custom authorities.
+* **Return Container Finalization Days**: this field represents the allowed period to add return shipments until finalizing the container where the options are: Daily, Weekly and Monthly. 
+* **Run At**: this field is linked to the ‘Return Container Finalization Days’ where the user has to select a certain time or date based on the selected value e.g.: If the user chooses an interval like ‘Weekly’ for the ‘Return Container Finalization Days,’ then the ‘Run At’ field allows you to specify a particular day of the week when this finalization process should occur, etc. 
+
+ By clicking on Save, the system adds SLA for the branch successfully.
+
+
+#### 2.8 E-Invoice Management
+
+The user can manage and **Add** a new branch E-invoice to be sent to the consignee. The user can also **View**, or **Edit** the invoice by navigating to the Branch screen via **CRM Module** as follows:
+
+![image](https://github.com/Deema05-93/Gn-teq/assets/143944308/f7545d53-2db0-43a6-8d37-f772253d9b62)
+
+
+                                       Figure 20 - E-Invoice Section
+
+Once the user clicks the **‘Add E-invoice’** button, the below page shows for setting the E-invoice, the user should fill in the below details: 
+
+
+![image](https://github.com/Deema05-93/Gn-teq/assets/143944308/accb37bf-8ef3-467f-a9a3-4df42bd46620)
+
+                                       Figure 21 - Add E-Invoice
+
+* **File Name Scheme**:  this field represents the invoice file name that will be sent.
+* **Format Type**: this field represents the preferred file format to share. e.g.:  PDF, CVC, etc.
+* **Destination Type**: this field represents the file’s destination type e.g.: Email link, email with an attachment, FTP, or system file that is yet to be shared. 
+
+By clicking on Save, the system adds the E-Invoice for the branch successfully.
+
