@@ -62,3 +62,37 @@ The user can add a new customer by navigating to the ‘Customer’ screen via C
                                   Figure 5- Add New Customer - Branch
 
 
+* **Branch Name**: this field represents the branch’s name.
+* **Currency Code**: this field represents the main branch’s currency code for all payments, e.g.: USD, SAR, EUR, etc.
+* **Consolidation Query**: this field represents the shipment properties that allow the user to combine shipment pieces together.
+* **VAT Number**: this field represents the main branch’s tax registration number.
+* **EORI Number**: this field represents the main branch’s economic operator’s registration where this Identification Number (EORI) is used for businesses that operate in and out of the EU /UK.
+* **IOSS Number**: this field represents the branch’s Import One Stop Shop (IOSS) Number which is used to declare and pay import VAT into EU countries for e-commerce packages.
+* **License Registration Number**: this field represents the main branch’s number that is usually found on the company trade license.
+* **GPI**: this field represents the main branch’s gross profit income.
+* **External Code**: this field represents the customer’s account number for integration purposes.
+* **Billing External Code**:  this field represents the customer’s account billing number used for integration purposes.
+* **Allowed COD Currencies**: this field represents the currencies that are accepted for Cash on Delivery (COD) shipments that will be paid by the consignee.
+* **Weight Unit**: this field represents the unit of measurement for weighing customer shipments, with the default value pre-set to KG (kilograms).
+* **Dimension unit**: this field represents the unit of measurement for measuring dimensions of customer shipments, with the default value pre-set to CM (centimeters).
+* **Branch Status**: this field represents the status for the customer’s main branch where active means that the branch is currently in use and inactive means that the address is not currently in use. 
+* **Allow Multi-Piece Shipments checkbox**: this field represents any shipment that contains more than one package and is grouped under one tracking number which should be marked as a multi-piece shipment.
+* **Enable Sending Electronic Invoice checkbox**: this option allows the branch to send the invoice as a soft copy electronically to the customer.
+* **Allow API Integration checkbox**: this field represents the branch’s integration made through API, when checked, the system displays the below fields:
+
+ o	API User Name.
+
+ o	API User Password.
+
+ o	Email. 
+* **Create Operational User checkbox**: this field represents the branch’s integration through the portal (system), when checked, the system displays the below fields: 
+ o	Operational User Name. 
+
+ o	Operational Password.
+
+ o	Email.
+* **Additional Value**: this section represents the extra fields based on the supplier/client needs: 
+o	Property Name: this represents the field name.
+
+o	Property Value: this represents the field value. 
+
