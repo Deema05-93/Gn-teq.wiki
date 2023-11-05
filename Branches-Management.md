@@ -73,7 +73,7 @@ Once the user clicks the button, the user should fill in the required informatio
 	           By clicking on Save changes, the user adds a new branch address.
 
 
-##### 2.5.2 Edit Address
+##### 2.5.2 Edit Address 
 
 The user can navigate to the Address that requires editing, then click on Edit to edit any of the below information:
 
