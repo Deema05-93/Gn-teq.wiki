@@ -128,5 +128,5 @@ Upon filling in the required information mentioned above, the user can create th
 
 * **Note**: the user can save the profile as a draft by selecting the 'Save as draft' option. This action will result in the account being created in a 'Draft' status, allowing users to revisit and complete the customer profile later.
 
-
+#### 1.2 Edit Customer
 
